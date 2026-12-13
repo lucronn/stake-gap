@@ -1,0 +1,177 @@
+[
+  {
+    "id": "backpack-staked-sol",
+    "mint": "BPSoLzmLQn47EP5aa7jmFngRL8KC3TWAeAwXwZD8ip3P",
+    "symbol": "bpSOL",
+    "pool": "ETVc1GBAiKzv2gNaA3Hfq4hsS1Mzh1NwQSxRFst7k8vz",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "binance-staked-sol",
+    "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+    "symbol": "BNSOL",
+    "pool": "Hr9pzexrBge3vgmBNRR8u42CNQgBXdHm4UkUN2DH4a7r",
+    "program": "Spl"
+  },
+  {
+    "id": "blazestake-staked-sol",
+    "mint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+    "symbol": "bSOL",
+    "pool": "stk9ApL5HeVAwPLr3TLhDXdZS8ptVu7zp6ov8HFDuMi",
+    "program": "Spl"
+  },
+  {
+    "id": "bonk-staked-sol",
+    "mint": "BonK1YhkXEGLZzwtcvRTip3gAL9nCeQD7ppZBLXhtTs",
+    "symbol": "bonkSOL",
+    "pool": "ArAQfbzsdotoKB5jJcZa3ajQrrPcWr2YQoDAEAiFxJAC",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "bybit-staked-sol",
+    "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+    "symbol": "bbSOL",
+    "pool": "2aMLkB5p5gVvCwKkdSo5eZAL1WwhZbxezQr1wxiynRhq",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "crypto-com-staked-sol",
+    "mint": "CDCSoLckzozyktpAp9FWT3w92KFJVEUxAU7cNu2Jn3aX",
+    "symbol": "CDCSOL",
+    "pool": "8B9yuGU5SbXLE56k4yH2AfqbMXNEah7MJMbZKDPqg23X",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "daosol",
+    "mint": "GEJpt3Wjmr628FqXxTgxMce1pLntcPV4uFi8ksxMyPQh",
+    "symbol": "daoSOL",
+    "pool": "7ge2xKsZXmqPxa3YmXxXmzCp9Hc2ezrTxh6PECaxCwrL",
+    "program": "Spl"
+  },
+  {
+    "id": "dfdv-staked-sol",
+    "mint": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx",
+    "symbol": "dfdvSOL",
+    "pool": "pyZMBjpWsVjKANAYK5mpNbKiws2krjRPZ2N2UYCSnbP",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "drift-staked-sol",
+    "mint": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ",
+    "symbol": "dSOL",
+    "pool": "9mhGNSPArRMHpLDMSmxAvuoizBqtBGqYdT8WGuqgxNdn",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "gate-staked-sol",
+    "mint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+    "symbol": "GTSOL",
+    "pool": "31Mwyr8Qof3LjB7Nn8fuWk6HcGVJCTYFYU3bAmW9fcL1",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "helius-staked-sol",
+    "mint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+    "symbol": "hSOL",
+    "pool": "3wK2g8ZdzAH8FJ7PKr2RcvGh7V9VYson5hrVsJM5Lmws",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "hylo-staked-sol",
+    "mint": "hy1oXYgrBW6PVcJ4s6s2FKavRdwgWTXdfE69AxT7kPT",
+    "symbol": "hyloSOL",
+    "pool": "hy1oDeVCVRDGkxS26qLVDvRhDpZGfWJ6w9AMvwMegwL",
+    "program": "SanctumSplMulti"
+  },
+  {
+    "id": "jito-staked-sol",
+    "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "symbol": "JitoSOL",
+    "pool": "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
+    "program": "Spl"
+  },
+  {
+    "id": "jpool",
+    "mint": "7Q2afV64in6N6SeZsAAB81TJzwDoD6zpqmHkzi9Dcavn",
+    "symbol": "JSOL",
+    "pool": "CtMyWsrUtAwXWiGr9WjHT5fC3p3fgV8cyGpLTo2LJzG1",
+    "program": "Spl"
+  },
+  {
+    "id": "jupiter-staked-sol",
+    "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+    "symbol": "JupSOL",
+    "pool": "8VpRhuxa7sUUepdY3kQiTmX9rS5vx4WgaXiAnXq4KCtr",
+    "program": "SanctumSplMulti"
+  },
+  {
+    "id": "lantern-staked-sol",
+    "mint": "LnTRntk2kTfWEY6cVB8K9649pgJbt6dJLS1Ns1GZCWg",
+    "symbol": "lanternSOL",
+    "pool": "LW3qEdGWdVrxNgxSXW8vZri7Jifg4HuKEQ1UABLxs3C",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "liquid-staking-token",
+    "mint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+    "symbol": "LST",
+    "pool": "DqhH94PjkZsjAqEze2BEkWhFQJ6EyU6MdtMphMgnXqeK",
+    "program": "Spl"
+  },
+  {
+    "id": "nansen-staked-sol",
+    "mint": "sctmTAsDn4tLUcemqoqYijfuRkiEfAMPi84PNq2EueR",
+    "symbol": "nxSOL",
+    "pool": "FyucURhqXtpSJzymEPmXLpr6tJKct5JuixVU5Tv9bCp7",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "phantom-staked-sol",
+    "mint": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL",
+    "symbol": "PSOL",
+    "pool": "pSPcvR8GmG9aKDUbn9nbKYjkxt9hxMS7kF1qqKJaPqJ",
+    "program": "Spl"
+  },
+  {
+    "id": "phase-labs-staked-sol",
+    "mint": "phaseZSfPxTDBpiVb96H4XFSD8xHeHxZre5HerehBJG",
+    "symbol": "phaseSOL",
+    "pool": "phasejkG1akKgqkLvfWzWY17evnH6mSWznnUspmpyeG",
+    "program": "SanctumSplMulti"
+  },
+  {
+    "id": "power-staked-sol",
+    "mint": "pWrSoLAhue6jUxUkbWgmEy5rD9VJzkFmvfTDV5KgNuu",
+    "symbol": "pwrSOL",
+    "pool": "DfiQgSvpW3Dy4gKfhtdHnWGHwFUrE8exvaxqjtMtAVxk",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "stronghold-staked-sol",
+    "mint": "strng7mqqc1MBJJV6vMzYbEqnwVGvKKGKedeCvtktWA",
+    "symbol": "strongSOL",
+    "pool": "GZDX5JYXDzCEDL3kybhjN7PSixL4ams3M2G4CvWmMmm5",
+    "program": "SanctumSpl"
+  },
+  {
+    "id": "the-vault-staked-sol",
+    "mint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+    "symbol": "vSOL",
+    "pool": "Fu9BYC6tWBo1KMKaP3CFoKfRhqv9akmy3DuYwnCyWiyC",
+    "program": "Spl"
+  },
+  {
+    "id": "xandeum-sol",
+    "mint": "XAnDeUmMcqFyCdef9jzpNgtZPjTj3xUMj9eXKn2reFN",
+    "symbol": "xandSOL",
+    "pool": "xanDnetFGrZkp49s8brXbg6T215JeDTeSfDF19wBiNQ",
+    "program": "Spl"
+  },
+  {
+    "id": "zippy-staked-sol",
+    "mint": "Zippybh3S5xYYam2nvL6hVJKz1got6ShgV4DyD1XQYF",
+    "symbol": "zippySOL",
+    "pool": "DxRFpqBQBC2nKcvh14gD1eizCj9Xi7ruMR3nCR3Hvw8f",
+    "program": "Spl"
+  }
+]

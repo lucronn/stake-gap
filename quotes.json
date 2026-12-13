@@ -1,0 +1,1587 @@
+{
+  "snapshot": {
+    "stamp": 1797171525,
+    "slot": 481038697,
+    "epoch": 1113,
+    "usd": 57.34,
+    "rows": [
+      {
+        "id": "blazestake-staked-sol",
+        "mint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+        "symbol": "bSOL",
+        "pool": "stk9ApL5HeVAwPLr3TLhDXdZS8ptVu7zp6ov8HFDuMi",
+        "program": "Spl",
+        "total": "876435055796893",
+        "supply": "658524227391352",
+        "fee": "10",
+        "divisor": "10000",
+        "price": 1.329246,
+        "volume": 208381.03194028832,
+        "asof": 1797171521
+      },
+      {
+        "id": "bybit-staked-sol",
+        "mint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+        "symbol": "bbSOL",
+        "pool": "2aMLkB5p5gVvCwKkdSo5eZAL1WwhZbxezQr1wxiynRhq",
+        "program": "SanctumSpl",
+        "total": "963214361874886",
+        "supply": "813529516774368",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.181984,
+        "volume": 3943809.518603546,
+        "asof": 1797171521
+      },
+      {
+        "id": "crypto-com-staked-sol",
+        "mint": "CDCSoLckzozyktpAp9FWT3w92KFJVEUxAU7cNu2Jn3aX",
+        "symbol": "CDCSOL",
+        "pool": "8B9yuGU5SbXLE56k4yH2AfqbMXNEah7MJMbZKDPqg23X",
+        "program": "SanctumSpl",
+        "total": "50841265234852",
+        "supply": "45463678356177",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.124619,
+        "volume": 240.98795247908708,
+        "asof": 1797171521
+      },
+      {
+        "id": "daosol",
+        "mint": "GEJpt3Wjmr628FqXxTgxMce1pLntcPV4uFi8ksxMyPQh",
+        "symbol": "daoSOL",
+        "pool": "7ge2xKsZXmqPxa3YmXxXmzCp9Hc2ezrTxh6PECaxCwrL",
+        "program": "Spl",
+        "total": "888406517503",
+        "supply": "705981076072",
+        "fee": "3",
+        "divisor": "1000",
+        "price": 1.262159,
+        "volume": 195.287078123016,
+        "asof": 1797171521
+      },
+      {
+        "id": "gate-staked-sol",
+        "mint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+        "symbol": "GTSOL",
+        "pool": "31Mwyr8Qof3LjB7Nn8fuWk6HcGVJCTYFYU3bAmW9fcL1",
+        "program": "SanctumSpl",
+        "total": "666800462084525",
+        "supply": "621512893584711",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.081491,
+        "volume": 19277.24288979129,
+        "asof": 1797171521
+      },
+      {
+        "id": "helius-staked-sol",
+        "mint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+        "symbol": "hSOL",
+        "pool": "3wK2g8ZdzAH8FJ7PKr2RcvGh7V9VYson5hrVsJM5Lmws",
+        "program": "SanctumSpl",
+        "total": "532609034788579",
+        "supply": "443531863011358",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.199164,
+        "volume": 4893.406054584881,
+        "asof": 1797171521
+      },
+      {
+        "id": "jito-staked-sol",
+        "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "symbol": "JitoSOL",
+        "pool": "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
+        "program": "Spl",
+        "total": "10000434699385040",
+        "supply": "7596009822612725",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.31449,
+        "volume": 7206680.12690988,
+        "asof": 1797171521
+      },
+      {
+        "id": "jupiter-staked-sol",
+        "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "symbol": "JupSOL",
+        "pool": "8VpRhuxa7sUUepdY3kQiTmX9rS5vx4WgaXiAnXq4KCtr",
+        "program": "SanctumSplMulti",
+        "total": "4789982394904907",
+        "supply": "3911956233753802",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.222872,
+        "volume": 629088.2315542945,
+        "asof": 1797171521
+      },
+      {
+        "id": "liquid-staking-token",
+        "mint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+        "symbol": "LST",
+        "pool": "DqhH94PjkZsjAqEze2BEkWhFQJ6EyU6MdtMphMgnXqeK",
+        "program": "Spl",
+        "total": "80525313887546",
+        "supply": "51609200672716",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.55872,
+        "volume": 4142.465864485905,
+        "asof": 1797171521
+      },
+      {
+        "id": "stronghold-staked-sol",
+        "mint": "strng7mqqc1MBJJV6vMzYbEqnwVGvKKGKedeCvtktWA",
+        "symbol": "strongSOL",
+        "pool": "GZDX5JYXDzCEDL3kybhjN7PSixL4ams3M2G4CvWmMmm5",
+        "program": "SanctumSpl",
+        "total": "27505376874473",
+        "supply": "22637208051914",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.213649,
+        "volume": 17.437071001303014,
+        "asof": 1797171521
+      },
+      {
+        "id": "the-vault-staked-sol",
+        "mint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+        "symbol": "vSOL",
+        "pool": "Fu9BYC6tWBo1KMKaP3CFoKfRhqv9akmy3DuYwnCyWiyC",
+        "program": "Spl",
+        "total": "1294704402267783",
+        "supply": "1092625795356819",
+        "fee": "10",
+        "divisor": "10000",
+        "price": 1.183603,
+        "volume": 1047.3862797033187,
+        "asof": 1797171521
+      },
+      {
+        "id": "zippy-staked-sol",
+        "mint": "Zippybh3S5xYYam2nvL6hVJKz1got6ShgV4DyD1XQYF",
+        "symbol": "zippySOL",
+        "pool": "DxRFpqBQBC2nKcvh14gD1eizCj9Xi7ruMR3nCR3Hvw8f",
+        "program": "Spl",
+        "total": "74586568213",
+        "supply": "60928314454",
+        "fee": "1",
+        "divisor": "1000",
+        "price": 1.22181,
+        "volume": 1.4569364344570013,
+        "asof": 1797171521
+      }
+    ],
+    "skipped": [
+      [
+        "bpSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "BNSOL",
+        "Mint supply or precision mismatch"
+      ],
+      [
+        "bonkSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "dfdvSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "dSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "hyloSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "JSOL",
+        "Mint supply or precision mismatch"
+      ],
+      [
+        "lanternSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "nxSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "PSOL",
+        "Mint supply or precision mismatch"
+      ],
+      [
+        "phaseSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "pwrSOL",
+        "Missing mark or older than 15 minutes"
+      ],
+      [
+        "xandSOL",
+        "Missing mark or older than 15 minutes"
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "symbol": "bSOL",
+      "size": 1,
+      "at": "2026-12-13T14:18:45.971713+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1329327096",
+        "otherAmountThreshold": "1327997769",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "8phK65jxmTPEN158xLgSr4oZvssw9SyTErpNZj3g7px4",
+              "label": "Whirlpool",
+              "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1329327096",
+              "updateContextSlot": "481036244"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038701,
+        "timeTaken": 0.001934426,
+        "swapUsdValue": "76.248497119233393760296",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1327526741",
+            "7SanaZyHJVdcr56szAJb1Vezsi491bqs4sU8bLLef1YG": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "bSOL",
+      "size": 100,
+      "at": "2026-12-13T14:18:47.219030+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "132929553121",
+        "otherAmountThreshold": "132796623568",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "8phK65jxmTPEN158xLgSr4oZvssw9SyTErpNZj3g7px4",
+              "label": "Whirlpool",
+              "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "84000000000",
+              "outAmount": "111660820662",
+              "updateContextSlot": "481036244"
+            },
+            "percent": 84,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "DvWpLaNUPqoCGn4foM6hekAPKqMtADJJbJWhwuMiT6vK",
+              "label": "Meteora",
+              "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "16000000000",
+              "outAmount": "21268732459",
+              "updateContextSlot": "481038684"
+            },
+            "percent": 16,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038707,
+        "timeTaken": 0.025523806,
+        "swapUsdValue": "7624.668660336666218572571",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "7SanaZyHJVdcr56szAJb1Vezsi491bqs4sU8bLLef1YG": "Not found",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "82998383464"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "bSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:18:48.462842+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1329001869594",
+        "otherAmountThreshold": "1327672867725",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0001741646047488535696664752",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "8phK65jxmTPEN158xLgSr4oZvssw9SyTErpNZj3g7px4",
+              "label": "Whirlpool",
+              "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "860000000000",
+              "outAmount": "1142940001853",
+              "updateContextSlot": "481036244"
+            },
+            "percent": 86,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "DvWpLaNUPqoCGn4foM6hekAPKqMtADJJbJWhwuMiT6vK",
+              "label": "Meteora",
+              "inputMint": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "140000000000",
+              "outAmount": "186061867741",
+              "updateContextSlot": "481038684"
+            },
+            "percent": 14,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038713,
+        "timeTaken": 0.032564777,
+        "swapUsdValue": "76229.2733959095740702935284",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "190068475571",
+            "7SanaZyHJVdcr56szAJb1Vezsi491bqs4sU8bLLef1YG": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "bbSOL",
+      "size": 1,
+      "at": "2026-12-13T14:18:49.694337+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1181547744",
+        "otherAmountThreshold": "1180366197",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0025787894843912957073310342",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD",
+              "label": "Byreal",
+              "inputMint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1181547744",
+              "updateContextSlot": "481037188"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038719,
+        "timeTaken": 0.000747399,
+        "swapUsdValue": "67.7766586225812010626816",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD": "1181547744",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1162542914"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "bbSOL",
+      "size": 100,
+      "at": "2026-12-13T14:18:50.932512+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "118154540709",
+        "otherAmountThreshold": "118036386169",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0025430725548738926746374864",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD",
+              "label": "Byreal",
+              "inputMint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "100000000000",
+              "outAmount": "118154540709",
+              "updateContextSlot": "481037188"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038725,
+        "timeTaken": 0.004779068,
+        "swapUsdValue": "6777.9085655527188264978705",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD": "118154540709",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "106886867068"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "bbSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:18:52.155601+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1181524155750",
+        "otherAmountThreshold": "1180342631595",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0022430855448905742672609717",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD",
+              "label": "Byreal",
+              "inputMint": "Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000000",
+              "outAmount": "1181524155750",
+              "updateContextSlot": "481037188"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038731,
+        "timeTaken": 0.003716179,
+        "swapUsdValue": "67799.470340505300680867175",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "87pbGHxigtjdMovzkAAFEe8XFVTETjDomoEFfpSFd2yD": "1181524155750",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "54400306989"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "GTSOL",
+      "size": 1,
+      "at": "2026-12-13T14:18:53.384549+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1071686614",
+        "otherAmountThreshold": "1070614928",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "7brDqArGUZQUm17LiRdCizc4BVxtoJiE5djTxPpcw32e",
+              "label": "Sanctum",
+              "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1071686614",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038736,
+        "timeTaken": 0.001114868,
+        "swapUsdValue": "61.4966562017405903854966",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "J1zXGxtCdZ7HgBUyLed7c3dDa39jSqR3oFQ2UebUHZFG": "Not found",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1047959136"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0,
+        "additionalIntermediateTokens": [
+          "axso1MBZ8Hz3RdBGeyDcvc3xP5R3YNfLYqREHRvwY2t",
+          "VoRLDaAR21dSQF6ofGEHYmHQAdPnJrTLNsQQdm7UHfB"
+        ]
+      }
+    },
+    {
+      "symbol": "GTSOL",
+      "size": 100,
+      "at": "2026-12-13T14:18:54.603405+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "107063594691",
+        "otherAmountThreshold": "106956531097",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0005360167730618065870705923",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "Gb7m4daakbVbrFLR33FKMDVMHAprRZ66CSYt4bpFwUgS",
+              "label": "Sanctum Infinity",
+              "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "98000000000",
+              "outAmount": "104920221463",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 98,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "7brDqArGUZQUm17LiRdCizc4BVxtoJiE5djTxPpcw32e",
+              "label": "Sanctum",
+              "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "2000000000",
+              "outAmount": "2143373228",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 2,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038742,
+        "timeTaken": 0.002309049,
+        "swapUsdValue": "6143.6365710124714665474579",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "37176536892",
+            "J1zXGxtCdZ7HgBUyLed7c3dDa39jSqR3oFQ2UebUHZFG": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0,
+        "additionalIntermediateTokens": [
+          "FRAGME9aN7qzxkHPmVP22tDhG87srsR9pr5SY9XdRd9R",
+          "sctmYgvuDE71ZMmm1x5QdXcwxsBjouS7GGioUTYa1d3",
+          "F41tY6PKNPtaZ6gytUBuyxkcpY4zroDr83FJsRuShKCL"
+        ]
+      }
+    },
+    {
+      "symbol": "GTSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:18:55.827763+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1070614504734",
+        "otherAmountThreshold": "1069543890230",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0005560335515903670210234535",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "Gb7m4daakbVbrFLR33FKMDVMHAprRZ66CSYt4bpFwUgS",
+              "label": "Sanctum Infinity",
+              "inputMint": "gateMurAxe4YFoUR6J63gXGKtkbTfdkMdLjZrCmThFP",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000000",
+              "outAmount": "1070614504734",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038748,
+        "timeTaken": 0.002401567,
+        "swapUsdValue": "61435.1352924741969057693246",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "J1zXGxtCdZ7HgBUyLed7c3dDa39jSqR3oFQ2UebUHZFG": "Not found",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "54143677823"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0,
+        "additionalIntermediateTokens": [
+          "FRAGME9aN7qzxkHPmVP22tDhG87srsR9pr5SY9XdRd9R",
+          "sctmYgvuDE71ZMmm1x5QdXcwxsBjouS7GGioUTYa1d3",
+          "F41tY6PKNPtaZ6gytUBuyxkcpY4zroDr83FJsRuShKCL"
+        ]
+      }
+    },
+    {
+      "symbol": "hSOL",
+      "size": 1,
+      "at": "2026-12-13T14:18:57.053444+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1199500592",
+        "otherAmountThreshold": "1198301092",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0014240321698914638535183022",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "51V5bAPGaz3vj4SiJeoLGNzAQNxGr4Vps8gSBKmSZx71",
+              "label": "Raydium CLMM",
+              "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1199500592",
+              "updateContextSlot": "481037275"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038754,
+        "timeTaken": 0.001355618,
+        "swapUsdValue": "68.8310132424667101401648",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "9m6cYJ8dd26Smzh35qDvFjkyqvMWYw1CwG5R5F7xWg9Q": "1175990191",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1181869972"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "hSOL",
+      "size": 100,
+      "at": "2026-12-13T14:18:58.266118+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "119943035979",
+        "otherAmountThreshold": "119823092944",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0013461206442177664297559134",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "51V5bAPGaz3vj4SiJeoLGNzAQNxGr4Vps8gSBKmSZx71",
+              "label": "Raydium CLMM",
+              "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "99000000000",
+              "outAmount": "118743675546",
+              "updateContextSlot": "481037275"
+            },
+            "percent": 99,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "HNEiXeGESQuBU3yGPBnpv4RoDoGWWAHJEq7zZvBi8z7G",
+              "label": "Meteora DLMM",
+              "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+              "outputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "inAmount": "1000000000",
+              "outAmount": "980590612",
+              "updateContextSlot": "481035002"
+            },
+            "percent": 1,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "GqvM1oqdDviL6fPYGxe7g5S16xpCHLLqceRtA41JZ6yc",
+              "label": "Sanctum",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "980590612",
+              "outAmount": "1199360433",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038759,
+        "timeTaken": 0.003662664,
+        "swapUsdValue": "6883.6383619311488597349504",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "8iC3HzYGW6ji6chaxRvNoBeG3uLgQZUPNL5R7RmM8uQv": "Not found",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "38577362202",
+            "9m6cYJ8dd26Smzh35qDvFjkyqvMWYw1CwG5R5F7xWg9Q": "117594723786"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "hSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:18:59.493030+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1197113483838",
+        "otherAmountThreshold": "1195916370355",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0033973969997035760546528432",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "6PYUFVAfdZ8fgp4QFENsfpVg4DYYcPmsm6pme3n3WAv1",
+              "label": "Sanctum",
+              "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "650000000000",
+              "outAmount": "777374923270",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 65,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "51V5bAPGaz3vj4SiJeoLGNzAQNxGr4Vps8gSBKmSZx71",
+              "label": "Raydium CLMM",
+              "inputMint": "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "350000000000",
+              "outAmount": "419738560568",
+              "updateContextSlot": "481037275"
+            },
+            "percent": 35,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038765,
+        "timeTaken": 0.002367538,
+        "swapUsdValue": "68694.9908414588334860686164",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "54429723706",
+            "9m6cYJ8dd26Smzh35qDvFjkyqvMWYw1CwG5R5F7xWg9Q": "1175556892867"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "JitoSOL",
+      "size": 1,
+      "at": "2026-12-13T14:19:00.712113+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1315224735",
+        "otherAmountThreshold": "1313909511",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "Etb72AHGeCAcD72s3PVtzdQGnkYNd2ny4ULb6YgKi58",
+              "label": "JupLend AMM",
+              "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1315224735",
+              "updateContextSlot": "481038769"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038771,
+        "timeTaken": 0.002168056,
+        "swapUsdValue": "75.4726701729405078300330",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": "1315117327",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1313690395"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "JitoSOL",
+      "size": 100,
+      "at": "2026-12-13T14:19:01.932602+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "131517301044",
+        "otherAmountThreshold": "131385783743",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "Etb72AHGeCAcD72s3PVtzdQGnkYNd2ny4ULb6YgKi58",
+              "label": "JupLend AMM",
+              "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "95000000000",
+              "outAmount": "124941644503",
+              "updateContextSlot": "481038769"
+            },
+            "percent": 95,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "D2G7dVp1tSsxKx9hs4PLvG5nECszWLg5A1YzahmFx8Pp",
+              "label": "Whirlpool",
+              "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+              "outputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "inAmount": "5000000000",
+              "outAmount": "5376221269",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 5,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "GqvM1oqdDviL6fPYGxe7g5S16xpCHLLqceRtA41JZ6yc",
+              "label": "Sanctum",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "5376221269",
+              "outAmount": "6575656541",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038776,
+        "timeTaken": 0.008348132,
+        "swapUsdValue": "7547.5316587721874774218028",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "8iC3HzYGW6ji6chaxRvNoBeG3uLgQZUPNL5R7RmM8uQv": "Not found",
+            "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": "131511337999",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "128906804970"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "JitoSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:19:03.166145+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1315103274374",
+        "otherAmountThreshold": "1313788171100",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp",
+              "label": "Whirlpool",
+              "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "360000000000",
+              "outAmount": "473437084767",
+              "updateContextSlot": "481038351"
+            },
+            "percent": 36,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "DdNwuNxTYp75YTET35J2zQv1DZ79Rs7CSdGHZ469bwre",
+              "label": "Sanctum",
+              "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "510000000000",
+              "outAmount": "670695810276",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 51,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "Etb72AHGeCAcD72s3PVtzdQGnkYNd2ny4ULb6YgKi58",
+              "label": "JupLend AMM",
+              "inputMint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "130000000000",
+              "outAmount": "170970379331",
+              "updateContextSlot": "481038779"
+            },
+            "percent": 13,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038782,
+        "timeTaken": 0.005194137,
+        "swapUsdValue": "75473.2627810527874054974392",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Hp53XEtt4S8SvPCXarsLSdGfZBuUr5mMmZmX2DRNXQKp": "1315077495783",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "54644076542"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "JupSOL",
+      "size": 1,
+      "at": "2026-12-13T14:19:04.378170+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1223100057",
+        "otherAmountThreshold": "1221876957",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0021013374276769928473394093",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "GqvM1oqdDviL6fPYGxe7g5S16xpCHLLqceRtA41JZ6yc",
+              "label": "Sanctum",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1223100057",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038787,
+        "timeTaken": 0.001258527,
+        "swapUsdValue": "70.1865981877826100666171",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "8iC3HzYGW6ji6chaxRvNoBeG3uLgQZUPNL5R7RmM8uQv": "Not found",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1218190631"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "JupSOL",
+      "size": 100,
+      "at": "2026-12-13T14:19:05.623761+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "122310005720",
+        "otherAmountThreshold": "122187695715",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.002028113687150712275510708",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "GqvM1oqdDviL6fPYGxe7g5S16xpCHLLqceRtA41JZ6yc",
+              "label": "Sanctum",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "100000000000",
+              "outAmount": "122310005720",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038794,
+        "timeTaken": 0.010131992,
+        "swapUsdValue": "7019.174833523433293521452",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "101179730107",
+            "8iC3HzYGW6ji6chaxRvNoBeG3uLgQZUPNL5R7RmM8uQv": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "JupSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:19:06.853764+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1222909502642",
+        "otherAmountThreshold": "1221686593140",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0021528331542255058300545778",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "GqvM1oqdDviL6fPYGxe7g5S16xpCHLLqceRtA41JZ6yc",
+              "label": "Sanctum",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "250000000000",
+              "outAmount": "305775014300",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 25,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "DtYKbQELgMZ3ihFUrCcCs9gy4djcUuhwgR7UpxVpP2Tg",
+              "label": "Whirlpool",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "530000000000",
+              "outAmount": "648152102755",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 53,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "2NjYrAWmiNE4dRRB8am4p8mWcvBDg22aGB9AfQoU9RRJ",
+              "label": "Whirlpool",
+              "inputMint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+              "outputMint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+              "inAmount": "220000000000",
+              "outAmount": "189323509488",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 22,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3",
+              "label": "Raydium CLMM",
+              "inputMint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "189323509488",
+              "outAmount": "268982385587",
+              "updateContextSlot": "481038583"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038799,
+        "timeTaken": 0.009856358,
+        "swapUsdValue": "70182.976267037339539757164",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "8EzbUfvcRT1Q6RL462ekGkgqbxsPmwC5FMLQZhSPMjJ3": "1222076963071",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "398397559541",
+            "8iC3HzYGW6ji6chaxRvNoBeG3uLgQZUPNL5R7RmM8uQv": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "LST",
+      "size": 1,
+      "at": "2026-12-13T14:19:08.065034+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1558360739",
+        "otherAmountThreshold": "1556802379",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0094424421713796262567770815",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "J9DoMJRFGiyVcQaL5uPgKBonEEj4aU2TASvW5GKFoByg",
+              "label": "Meteora",
+              "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1558360739",
+              "updateContextSlot": "481038778"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038805,
+        "timeTaken": 0.001176358,
+        "swapUsdValue": "89.434577558219652293938",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "J9DoMJRFGiyVcQaL5uPgKBonEEj4aU2TASvW5GKFoByg": "1558360739",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1547413456"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "LST",
+      "size": 100,
+      "at": "2026-12-13T14:19:09.289685+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "155750453240",
+        "otherAmountThreshold": "155594702787",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0099866819596824207825145618",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "J9DoMJRFGiyVcQaL5uPgKBonEEj4aU2TASvW5GKFoByg",
+              "label": "Meteora",
+              "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "100000000000",
+              "outAmount": "155750453240",
+              "updateContextSlot": "481038779"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038811,
+        "timeTaken": 0.006122097,
+        "swapUsdValue": "8938.54397214805816040008",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "J9DoMJRFGiyVcQaL5uPgKBonEEj4aU2TASvW5GKFoByg": "155750453240",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "41657023058"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "LST",
+      "size": 1000,
+      "at": "2026-12-13T14:19:10.507957+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1555006276115",
+        "otherAmountThreshold": "1553451269839",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.011668115481998782819392516",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "3phB3rw6av1e8KhjQgbKr62UHwBBaxNASE9CWUjidmg5",
+              "label": "Sanctum",
+              "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "880000000000",
+              "outAmount": "1368135979829",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 88,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "J9DoMJRFGiyVcQaL5uPgKBonEEj4aU2TASvW5GKFoByg",
+              "label": "Meteora",
+              "inputMint": "LSTxxxnJzKDFSLr4dUkPcmCf5VyryEqzPLz5j4bpxFp",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "120000000000",
+              "outAmount": "186870296286",
+              "updateContextSlot": "481038778"
+            },
+            "percent": 12,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038817,
+        "timeTaken": 0.002090128,
+        "swapUsdValue": "89233.62795085492091963595",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "J9DoMJRFGiyVcQaL5uPgKBonEEj4aU2TASvW5GKFoByg": "565054417270",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "54999296257"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "vSOL",
+      "size": 1,
+      "at": "2026-12-13T14:19:11.725753+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7&outputMint=So11111111111111111111111111111111111111112&amount=1000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+        "inAmount": "1000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1183678441",
+        "otherAmountThreshold": "1182494763",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "7TY9HFLwy8BpS1sGNzYt281YY9WP4V1TzKcYbYft5SD1",
+              "label": "Meteora",
+              "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "1000000000",
+              "outAmount": "1183678441",
+              "updateContextSlot": "481038778"
+            },
+            "percent": 100,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038823,
+        "timeTaken": 0.000956455,
+        "swapUsdValue": "67.9166154796525160886462",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "1150018021",
+            "2jieFDtgChGY76j62EfpNCRGKLGwSicRJndWWe4UobXa": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "vSOL",
+      "size": 100,
+      "at": "2026-12-13T14:19:12.956927+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7&outputMint=So11111111111111111111111111111111111111112&amount=100000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+        "inAmount": "100000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "118091677415",
+        "otherAmountThreshold": "117973585738",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0005968351238292628503723154",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "7TY9HFLwy8BpS1sGNzYt281YY9WP4V1TzKcYbYft5SD1",
+              "label": "Meteora",
+              "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "82000000000",
+              "outAmount": "96901140729",
+              "updateContextSlot": "481038779"
+            },
+            "percent": 82,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "Gb7m4daakbVbrFLR33FKMDVMHAprRZ66CSYt4bpFwUgS",
+              "label": "Sanctum Infinity",
+              "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "18000000000",
+              "outAmount": "21190536686",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 18,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038829,
+        "timeTaken": 0.006201958,
+        "swapUsdValue": "6775.8157693282853550202530",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "106719349925",
+            "2jieFDtgChGY76j62EfpNCRGKLGwSicRJndWWe4UobXa": "Not found"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    },
+    {
+      "symbol": "vSOL",
+      "size": 1000,
+      "at": "2026-12-13T14:19:14.183945+00:00",
+      "url": "https://lite-api.jup.ag/swap/v1/quote?inputMint=vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7&outputMint=So11111111111111111111111111111111111111112&amount=1000000000000&slippageBps=10&swapMode=ExactIn",
+      "quote": {
+        "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+        "inAmount": "1000000000000",
+        "outputMint": "So11111111111111111111111111111111111111112",
+        "outAmount": "1180666564859",
+        "otherAmountThreshold": "1179485898295",
+        "swapMode": "ExactIn",
+        "slippageBps": 10,
+        "platformFee": null,
+        "priceImpactPct": "0.0008085858269952932259068501",
+        "routePlan": [
+          {
+            "swapInfo": {
+              "ammKey": "F854SSh5auPgEoaL4JSKzxcK4XtHgqcB3YbJXPTSSYVp",
+              "label": "Sanctum",
+              "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "950000000000",
+              "outAmount": "1121522777398",
+              "updateContextSlot": "481038588"
+            },
+            "percent": 95,
+            "bps": null
+          },
+          {
+            "swapInfo": {
+              "ammKey": "7TY9HFLwy8BpS1sGNzYt281YY9WP4V1TzKcYbYft5SD1",
+              "label": "Meteora",
+              "inputMint": "vSoLxydx6akxyMD9XEcPvGYNGq6Nn66oqVb3UkGkei7",
+              "outputMint": "So11111111111111111111111111111111111111112",
+              "inAmount": "50000000000",
+              "outAmount": "59143787461",
+              "updateContextSlot": "481038779"
+            },
+            "percent": 5,
+            "bps": null
+          }
+        ],
+        "contextSlot": 481038835,
+        "timeTaken": 0.005624831,
+        "swapUsdValue": "67743.8012873387467410654138",
+        "mostReliableAmmsQuoteReport": {
+          "info": {
+            "2jieFDtgChGY76j62EfpNCRGKLGwSicRJndWWe4UobXa": "Not found",
+            "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": "54386212145"
+          }
+        },
+        "longtailMarketQuoteReport": null,
+        "useIncurredSlippageForQuoting": null,
+        "useRewards": null,
+        "loadedLongtailToken": false,
+        "instructionVersion": null,
+        "transactionVersion": 0
+      }
+    }
+  ]
+}

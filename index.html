@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stake Gap — Solana withdrawal calculator</title>
+<style>
+@font-face{font-family:DM;src:url(dmsans.woff2);font-weight:100 1000}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f8f6;color:#082e34;font:16px/1.45 DM,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1260px;padding:0 4vw 40px;margin:auto}
+header,section,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:20px 0;border-bottom:1px solid #ccdcd6}
+strong{font-size:23px;letter-spacing:-1px}
+strong:before{content:"";display:inline-block;width:24px;height:18px;margin-right:10px;background:linear-gradient(to bottom,#00766c 40%,transparent 40% 60%,#00766c 60%);transform:skew(-22deg)}
+a{color:inherit;text-underline-offset:3px}
+h1{font-size:clamp(34px,4.5vw,62px);line-height:1.05;letter-spacing:-.058em;margin:32px 0 12px}
+p{margin:8px 0 18px}
+#lead{max-width:760px;font-size:18px}
+small,footer,header,details,summary{font-size:14px}
+.workspace{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:4%;align-items:start;margin-top:32px}
+section{margin-bottom:16px;flex-wrap:wrap}
+h2{font-size:23px;margin:0;letter-spacing:-.7px}
+select,input,button{color:inherit;font:inherit}
+select{background:transparent;border:1px solid #98b6ab;padding:8px;border-radius:6px;font-size:14px}
+button,summary,select{cursor:pointer}
+:focus-visible{outline:3px solid #ef8b1d;outline-offset:2px}
+.row{display:grid;grid-template-columns:24% 1fr 18% 20%;align-items:center;text-align:right;width:100%;background:none;border:0;border-bottom:1px solid #d6e2dd;padding:12px 9px;font-size:15px}
+.row :first-child{text-align:left}
+.row:hover,.row[aria-pressed=true]{background:#daeee8}
+.row[aria-pressed=true]{box-shadow:inset 4px 0 #00766c}
+.labels{font-size:13px;color:#49675f}
+.labels:hover{background:none}
+.track{height:16px;position:relative;background:linear-gradient(to right,transparent 49.7%,#7e9a94 49.7% 50.3%,transparent 50.3%)}
+.track i{position:absolute;top:3px;height:10px}
+.pos{color:#00766c}
+.neg{color:#a64122}
+aside{background:#082e34;color:#f5f8f6;padding:clamp(18px,2.4vw,34px);border-radius:18px;position:sticky;top:12px}
+aside details{color:#c0d8d3;margin:12px 0}
+aside section{margin-bottom:20px}
+aside h2{font-size:32px;color:#d5f593}
+aside small,aside label,aside p{color:#c0d8d3;font-size:14px}
+input{display:block;width:100%;border-radius:7px;background:#184248;border:1px solid #59817e;padding:9px 12px;font-size:19px;color:white;margin:5px 0 14px}
+input::placeholder{color:#a8c5c1}
+.line{padding:6px 0;font-size:15px}
+.line b{text-align:right}
+#result{color:#d5f593;font-size:clamp(24px,2.6vw,38px);letter-spacing:-1px;font-weight:700;line-height:1.2;margin-top:18px}
+#explain{margin-bottom:12px;min-height:42px}
+aside .line:last-child{border-top:1px solid #48706d;padding-top:14px;font-size:13px}
+details{margin:20px 0;color:#365950}
+li{margin:4px 0}
+footer{margin-top:34px;border-top:1px solid #ccdcd6;padding-top:18px;flex-wrap:wrap}
+@media(max-width:800px){
+.workspace{display:flex;flex-direction:column;gap:22px}
+.workspace>*,aside{width:100%;position:static}
+#rows{max-height:290px;overflow:auto}
+header{flex-wrap:wrap;gap:6px;font-size:13px}
+header span{order:3;width:100%}
+.row{font-size:13px;padding:12px 6px;grid-template-columns:27% 1fr 19% 22%}
+.labels{font-size:11px}
+}
+#samples{display:block;width:100%;background:#184248;color:white;margin-top:6px}
+#sampleBox{display:block;margin-bottom:14px}
+#sampleBox[hidden]{display:none}
+#quoteSource{display:block;font-size:13px}
+</style>
+<main>
+<header><strong>Stake Gap</strong><span id="stamp"></span><a href="https://www.coingecko.com/en/api">Data provided by CoinGecko</a></header>
+<h1>What does an instant exit cost?</h1>
+<p id="lead"></p>
+<div class="workspace">
+<div>
+<section><h2>Solana staking tokens</h2>
+<select id="volume" aria-label="Minimum 24-hour USD volume">
+<option value="1000">$1k+ volume</option><option value="10000">$10k+ volume</option>
+<option value="100000">$100k+ volume</option><option value="0">All volumes</option>
+</select></section>
+<div class="row labels"><span>Token</span><span style="text-align:center">Sell ← &nbsp; → Stake</span><span>Net bp</span><span>24h USD</span></div>
+<div id="rows"></div>
+<details><summary id="coverage"></summary><ul id="skips"></ul></details>
+<details><summary>How the comparison works</summary>
+<p>One basis point is 0.01%. The chart compares stake after the pool fee with the CoinGecko SOL price for one token. Positive numbers favor withdrawing stake. Negative numbers favor the market price. The bars share a zero axis and rescale with the filter.</p>
+<p>Withdrawing delegated stake can require a new account, enough validator liquidity and a cooldown before spending SOL. The chart omits rent, transaction fees, future rewards and changes during cooldown. The calculator includes the extra costs you enter. Market prices are indicative. Volume measures trading activity across venues and cannot establish liquidity for your order.</p>
+<p>The calculator rounds token fees up and stake lamports down. Enter the total SOL you would actually receive from a swap to replace the market estimate in the calculator.</p>
+</details>
+</div>
+<aside id="calculator">
+<section><h2 id="symbol"></h2><small id="priceTime"></small></section>
+<label>Staking tokens held<input id="amount" inputmode="decimal" value="100" maxlength="21"></label>
+<label>Swap quote in SOL for the full amount (optional)<input id="quote" inputmode="decimal" placeholder="Use market estimate" maxlength="21"></label>
+<label id="sampleBox" hidden>Replay a saved Jupiter quote
+<select id="samples"></select><span id="quoteSource"></span></label>
+<details id="costs">
+<summary>Additional costs in SOL</summary>
+<p>Enter only costs outside the quote and pool fee. Include network fees and any nonrefundable account costs. Leave blank for zero.</p>
+<label>Swap costs<input id="swapCost" inputmode="decimal" placeholder="0" maxlength="21"></label>
+<label>Withdrawal costs<input id="stakeCost" inputmode="decimal" placeholder="0" maxlength="21"></label>
+</details>
+<div class="line"><span id="basis">Market estimate</span><b id="sale"></b></div>
+<div class="line"><span>Gross stake</span><b id="gross"></b></div>
+<div class="line"><span id="feeLabel">Pool fee</span><b id="fee"></b></div>
+<div class="line"><span>Stake after fee</span><b id="net"></b></div>
+<div class="line"><span>Break-even swap quote</span><b id="threshold"></b></div>
+<div aria-live="polite"><div id="result"></div><p id="explain"></p></div>
+<div class="line"><a id="pool">Solana pool</a><a id="market">CoinGecko price</a></div>
+</aside>
+</div>
+<footer><span id="block"></span><span>Snapshot only. <a id="download" href="comparison.csv" download>Download quote comparisons</a></span></footer>
+</main>
+<script src="snapshot.js"></script>
+<script src="archive.js"></script>
+<script src="app.js"></script>
+</html>

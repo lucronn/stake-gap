@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stake Gap | Quote replay demo</title>
+<style>
+@font-face{font-family:"DM Sans";src:url("dmsans.woff2") format("woff2");font-display:swap}
+:root{font-family:"DM Sans",system-ui,sans-serif;color:#182d29;background:#f5f7f3}
+body{margin:0}main{max-width:850px;margin:clamp(1.25rem,5vw,4rem) auto;padding:0 1rem}
+h1{font-size:clamp(2.25rem,6vw,4rem);line-height:1.04;letter-spacing:-.045em}
+video{width:100%;display:block;border-radius:.65rem;background:#182d29}
+a{color:#205f52;text-underline-offset:.2em}a:focus-visible{outline:3px solid #ae6200;outline-offset:4px}
+p{line-height:1.6;max-width:65ch}
+</style>
+</head>
+<body><main>
+<a href="./">Open the Stake Gap calculator</a>
+<h1>Stake Gap quote replay</h1>
+<p>Replay saved Jupiter quotes against the stake claim after the pool fee. The recording uses the December 13, 2026 snapshot.</p>
+<video controls playsinline preload="metadata" aria-label="65-second Stake Gap demonstration with on-screen captions">
+  <source src="stake-gap-demo.mp4" type="video/mp4">
+  <a href="stake-gap-demo.mp4">Download the demonstration</a>
+</video>
+<p>For one JitoSOL, the saved quote led by 3,389 lamports. Using the minimum at 10 basis points instead left it 1,311,835 lamports behind the stake claim. Extra costs start at zero in the replay.</p>
+</main></body></html>
